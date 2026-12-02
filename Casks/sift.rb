@@ -14,7 +14,7 @@ cask "sift" do
 
   auto_updates true
   conflicts_with cask: "sift-cn"
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur"
 
   app "Sift.app"
 
