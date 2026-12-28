@@ -1,6 +1,6 @@
 cask "sift-cn" do
-  version "0.21.1"
-  sha256 "aee4a972810fa5df931a6d8fbb2096e311530fa6f73e170b7d2aea394e4a6986"
+  version "0.22.0"
+  sha256 "14d4f899affad7e90e76327cdbb84bdde5185910844423bdfd0e7d2edcaea5f5"
 
   url "https://ghfast.top/https://github.com/kinyokun/sift/releases/download/v#{version}/Sift_#{version}_universal.dmg"
   name "Sift"
